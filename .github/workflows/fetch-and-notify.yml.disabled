@@ -1,3 +1,4 @@
+# 無効化: GitHub Actions を停止（Perplexity API 利用不可のため）。再有効化する場合は拡張子を .yml に戻す。
 name: 大学オープンキャンパス情報スクレーピング・通知
 
 on:
